@@ -36,7 +36,24 @@
       "icons/128x128.png",
       "icons/128x128@2x.png",
       "icons/icon.icns",
-      "icons/icon.ico"
-    ]
+      "icons/icon.ico",
+      "icons/icon.png"
+    ],
+    "linux": {
+      "appimage": {
+        "bundleMediaFramework": true,
+        "files": {}
+      },
+      "deb": {
+        "files": {}
+      },
+      "rpm": {
+        "files": {}
+      },
+      "desktopTemplate": "golutra.desktop"
+    },
+    "shortDescription": "AI Workforce Orchestration Platform",
+    "longDescription": "golutra is a next-generation multi-agent workspace that transforms your existing CLI tools into a unified AI collaboration hub.",
+    "category": "Development"
   }
 }

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Categories=Development;IDE;
+Comment=Multi-agent AI workforce orchestration platform
+Exec=golutra %F
+Icon=golutra
+Name=golutra
+StartupNotify=true
+Terminal=false
+Type=Application
+MimeType=x-scheme-handler/golutra;

@@ -157,11 +157,17 @@ pub fn run() {
                 }
             }
             if let WindowEvent::CloseRequested { api, .. } = event {
-                if cfg!(target_os = "windows") && window.label() == MAIN_WINDOW_LABEL {
+                #[cfg(target_os = "windows")]
+                if window.label() == MAIN_WINDOW_LABEL {
                     // Windows 关闭按钮走托盘最小化，避免误退出。
                     api.prevent_close();
                     let _ = window.hide();
                     return;
+                }
+                #[cfg(target_os = "linux")]
+                {
+                    // Linux 上直接关闭，无托盘最小化行为。
+                    let _ = window;
                 }
             }
             if matches!(
